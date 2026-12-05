@@ -1,0 +1,31 @@
+
+<svg
+    xmlns="http://www.w3.org/2000/svg"
+    viewBox="0 0 80 80"
+    width="80"
+    height="80"
+>
+    <!-- Left face -->
+    <path
+        fill="#999999"
+        d="M 0,15 L 20,8 V 58 L 0,65 Z"
+    />
+
+    <!-- Centre face -->
+    <path
+         fill="#c980c9"
+         d="M 37.506,29.977 V 79.977 L 25,75 V 25 Z"
+    />
+
+    <!-- Right face -->
+    <path
+        fill="#c980c9"
+        d="M 80,15 L 60,22 V 72 L 80,65 Z"
+    />
+
+    <!-- Top face -->
+    <path
+        fill="#999999"
+        d="M 42.527,0 L 55,5 V 55 L 42.527,50 Z"
+    />
+</svg>
